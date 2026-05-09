@@ -1,0 +1,6 @@
+# Placeholder: Copia e filtra da table_creation_order.txt generato da analyze_dependencies.py
+# Esempio ordine (modifica secondo le tue tabelle)
+MaintenanceType
+Vendor
+Dossier
+ScheduledMaintenanceJob

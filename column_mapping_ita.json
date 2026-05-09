@@ -1,0 +1,15 @@
+{
+    "Dossier": {
+        "DataCreazione": "CreatedDate",
+        "CreatoDa": "CreatedBy",
+        "Numero": "Number"
+    },
+    "Fornitore": {
+        "DataCreazione": "CreatedDate",
+        "Nome": "Name"
+    },
+    "ManutenzioneProgrammata": {
+        "TipoManutenzioneProgrammata": "MaintenanceTypeId",
+        "DataInizio": "StartDate"
+    }
+}

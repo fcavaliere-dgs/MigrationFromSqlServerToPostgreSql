@@ -1,0 +1,6 @@
+Dossier
+Fornitore
+ManutenzioneProgrammata
+TipoManutenzione
+RichiestaLavoro
+Struttura

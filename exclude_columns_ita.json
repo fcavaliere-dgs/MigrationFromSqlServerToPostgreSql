@@ -1,0 +1,99 @@
+{
+    "Dossier": [
+        "Number_UNQ"
+    ],
+    "InfrastructuralComplex": [
+        "RowVersion"
+    ],
+    "Contract": [
+        "InfrastructuralComplexId",
+        "RowVersion",
+        "ContractNumber_UNQ"
+    ],
+    "Asset": [
+        "RowVersion"
+    ],
+    "ElectricEnergyBill": [
+        "RowVersion"
+    ],
+    "WorkOrder": [
+        "RowVersion"
+    ],
+    "ChargingStationReception": [
+        "RowVersion"
+    ],
+    "FireExtinguisherReception": [
+        "RowVersion"
+    ],
+    "GeneratorReception": [
+        "RowVersion"
+    ],
+    "Request": [
+        "RowVersion"
+    ],
+    "WorkOrderJob": [
+        "RowVersion"
+    ],
+    "Accommodation": [
+        "RowVersion",
+        "CityId",
+        "PostalCode"
+    ],
+    "EnergyEfficiency": [
+        "RowVersion"
+    ],
+    "EnergyEfficiencyDiagnosis": [
+        "RowVersion"
+    ],
+    "AccommodationAssignment": [
+        "RowVersion"
+    ],
+    "AssetType": [
+        "RowVersion"
+    ],
+    "BedAssignment": [
+        "RowVersion"
+    ],
+    "BurdenType": [
+        "RowVersion"
+    ],
+    "Dormitory": [
+        "RowVersion"
+    ],
+    "GasBill": [
+        "RowVersion"
+    ],
+    "GasBottleBill": [
+        "RowVersion"
+    ],
+    "HierarchicalLadderInitiative": [
+        "RowVersion"
+    ],
+    "InfrastructuralComplexManager": [
+        "RowVersion"
+    ],
+    "InfrastructuralInitiative": [
+        "RowVersion"
+    ],
+    "InfrastructureOfficeOpinionInitiativeType": [
+        "RowVersion"
+    ],
+    "OtherExpenses": [
+        "RowVersion"
+    ],
+    "ProposedStructure": [
+        "RowVersion"
+    ],
+    "TarsuBill": [
+        "RowVersion"
+    ],
+    "WaterBill": [
+        "RowVersion"
+    ],
+    "Bed": [
+        "RowVersion"
+    ],
+    "InfrastructureOfficeExaminationInitiative": [
+        "RowVersion"
+    ]
+}

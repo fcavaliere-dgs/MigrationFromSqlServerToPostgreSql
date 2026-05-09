@@ -1,0 +1,8 @@
+{
+    "Dossier": "Dossier",
+    "Fornitore": "Vendor",
+    "ManutenzioneProgrammata": "ScheduledMaintenanceJob",
+    "TipoManutenzione": "MaintenanceType",
+    "RichiestaLavoro": "WorkOrder",
+    "Struttura": "Structure"
+}
